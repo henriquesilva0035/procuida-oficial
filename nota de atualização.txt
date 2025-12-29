@@ -1,0 +1,38 @@
+bugs resolvido na att 3.1.1
+
+bug do formulario quando o nutri enviava que parecia ter dois - foi corrigido
+bug que nao aparecia os formularios enviado no hirotico do perfil do paciente  - corrigido
+bug que nao aparecia os formularios de acompanhamento no nutri - corrigido
+bug que nao deixava o nutri ver a foto anexada pelo paciente - corrigdo
+nutri poderia respodner formulario do paciente - corrigido
+
+----------------------------------------------------------------------------------------------------------------------------
+nutri2@gmail.com
+paciente1@gmail.com
+senha ambos: 123
+
+bugs resolvidos att 3.1.2
+
+agora historico te consulta tem rolagem
+hisotrioc de aacompanhamento tbm tem rolagem
+abaixo do hisotiroc de acompanhamento tem parte onde nutri envia e anexa exames
+
+--------------------------------------------------------------------------------------------------------------------------------
+bugs resolvidos att 3.1.3
+
+agr historico tem rolagem
+os acompanhamentos tem rolagem
+nutri consegue enviar exames pra paciente
+pacinet ecosnegue baixar exames
+
+encerrando aqui e salvando para a 3.1.4
+
+------------------------------------------------------------------------------------------------------------------------
+
+bugs resolvidos na att 3.1.4 - produção
+ agora aparece paciente para personal
+adicionado botoes para vincular outros profissionais
+melhorado a logica de nutri e personal
+
+
+encerrando aqui, e iniciando a 3.1.5 - desenvolvimento

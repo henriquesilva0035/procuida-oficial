@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "br.com.procuida.twa",
+        "sha256_cert_fingerprints": ["1E0:18:36:06:CC:94:D0:C3:9A:19:CB:4B:4A:AE:F7:BF:82:9E:1E:ED:2C:8E:2B:AB:86:44:7A:E6:54:66:51:B3"]
+      }
+    }]
